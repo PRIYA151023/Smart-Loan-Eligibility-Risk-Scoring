@@ -1,0 +1,4 @@
+applicant_id,risk_score,eligibility
+101,-0.8258618156333096,Low Risk
+102,0.4276721753554651,Moderate Risk
+103,0.39818964027784426,Moderate Risk

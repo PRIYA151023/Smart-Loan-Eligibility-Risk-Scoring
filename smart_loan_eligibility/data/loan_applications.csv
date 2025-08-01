@@ -1,0 +1,4 @@
+applicant_id,income,credit_score,loan_amount,loan_term,age,existing_loans
+101,60000,720,20000,36,29,1
+102,45000,650,15000,24,41,2
+103,32000,580,12000,12,23,0
